@@ -1,0 +1,427 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DGP Survival Grand Prix</title>
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<meta name="claude:search" content="A survival competition simulation in Spanish, inspired by Kamen Rider. You create participants, advance day cycles, give Game Master orders that an AI interprets, and chat privately with characters. Dark tabbed layout.">
+<style>
+:root{--bg:#0b1020;--panel:#151d32;--panel2:#1d2943;--line:#344363;--text:#edf3ff;--muted:#a9b8d3;--accent:#f2b84b;--red:#e76b73;--green:#68c69a;--blue:#75a9f8}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 20% 0%,#1a2b4c 0,#0b1020 45%);color:var(--text);font:15px/1.45 system-ui,Segoe UI,Arial,sans-serif}
+header{padding:22px clamp(16px,4vw,48px);border-bottom:1px solid var(--line);background:#0b1020dd;position:sticky;top:0;z-index:5;backdrop-filter:blur(12px)}
+.brand{display:flex;align-items:center;gap:14px}.logo{width:48px;height:48px;border:2px solid var(--accent);border-radius:14px;display:grid;place-items:center;font-size:25px;color:var(--accent);font-weight:900}
+h1{font-size:clamp(20px,3vw,29px);margin:0;letter-spacing:.06em}header p{margin:3px 0 0;color:var(--muted);font-size:13px}
+nav{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}.tab,button{border:1px solid var(--line);background:var(--panel2);color:var(--text);padding:10px 14px;border-radius:10px;cursor:pointer;font-weight:650}.tab.active{border-color:var(--accent);color:var(--accent);background:#332b20}
+button.primary{background:var(--accent);color:#17130b;border-color:var(--accent)}button.danger{border-color:#8d424b;color:#ffb4b8;background:#3b202b}button:disabled{opacity:.45;cursor:not-allowed}
+main{max-width:1250px;margin:24px auto;padding:0 18px 60px}.view{display:none}.view.active{display:block}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(245px,1fr));gap:14px}
+.panel,.stat,.person{background:linear-gradient(145deg,var(--panel),#111a2d);border:1px solid var(--line);border-radius:15px;padding:17px}.panel h2,.panel h3{margin:0 0 12px}.muted{color:var(--muted)}.big{font-size:30px;font-weight:850;color:var(--accent)}.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px;margin:15px 0}.stat small{display:block;color:var(--muted)}.stat strong{font-size:24px}
+label{display:block;color:var(--muted);font-size:13px;margin:10px 0 5px}input,select,textarea{width:100%;padding:10px;border:1px solid var(--line);border-radius:9px;background:#0c1425;color:var(--text);font:inherit}textarea{min-height:72px;resize:vertical}.row{display:flex;gap:10px;flex-wrap:wrap;align-items:end}.row>*{flex:1;min-width:130px}.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:13px}
+.person{padding:13px}.person-top{display:flex;justify-content:space-between;gap:10px}.person h3{margin:0}.tag{font-size:11px;padding:3px 8px;border-radius:20px;background:#263653;color:#c7d9ff;white-space:nowrap}.tag.alive{background:#173b34;color:#a5f0cd}.tag.out{background:#49242b;color:#ffb8bf}.bar{height:7px;background:#27334b;border-radius:9px;overflow:hidden;margin-top:5px}.bar i{display:block;height:100%;background:var(--green)}
+.arena{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.zone{min-height:112px;border:1px solid var(--line);border-radius:13px;padding:12px;background:linear-gradient(145deg,#1b3450,#172238)}.zone strong{display:block;color:#c9dcff}.zone span{font-size:13px;color:var(--muted)}
+.log{max-height:390px;overflow:auto;display:flex;flex-direction:column;gap:7px}.event{padding:9px 11px;border-left:3px solid var(--blue);background:#111a2b;border-radius:5px;font-size:13px}.event.good{border-color:var(--green)}.event.warn{border-color:var(--accent)}.event.bad{border-color:var(--red)}
+hr{border:0;border-top:1px solid var(--line);margin:17px 0}.notice{padding:12px;border:1px solid #65512c;background:#30291d;color:#f5d99b;border-radius:10px;font-size:13px}
+footer{text-align:center;color:var(--muted);font-size:12px;padding:20px}
+@media(max-width:600px){.arena{grid-template-columns:repeat(2,1fr)}header{position:static}.tab{padding:9px 10px;font-size:13px}}
+#fab,#fab2{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));width:62px;height:62px;border-radius:50%;padding:0;font-size:24px;background:var(--accent);color:#17130b;border-color:var(--accent);box-shadow:0 4px 14px #0009;z-index:20}
+#game,#chat{padding-bottom:80px}
+dialog{background:var(--panel2);color:var(--text);border:1px solid var(--line);border-radius:12px;max-width:min(90vw,420px)}
+</style>
+</head>
+<body>
+<header>
+ <div class="brand"><div class="logo">D</div><div><h1>DGP SURVIVAL GRAND PRIX</h1><p>La supervivencia comienza antes de la transformación.</p></div></div>
+ <nav>
+  <button class="tab active" data-view="home">Menú</button><button class="tab" data-view="people">Personajes</button><button class="tab" data-view="cards">Tarjetas</button><button class="tab" data-view="game">Partida</button><button class="tab" data-view="chat">Chat</button><button class="tab" data-view="duels">Desafíos</button><button class="tab" data-view="follow">Seguimiento</button><button class="tab" data-view="settings">Ajustes</button>
+ </nav>
+</header>
+<main>
+<section id="home" class="view active">
+ <div class="panel">
+  <h2>Bienvenido al Grand Prix</h2><p class="muted">Crea a tus participantes, completa el resto con competidores generados y observa cómo evoluciona cada ciclo. Las decisiones se calculan al mismo tiempo usando el estado inicial de todos.</p>
+  <div class="actions"><button class="primary" id="newGame">Nueva partida</button><button id="continueGame">Continuar partida guardada</button><button id="exportSave">Exportar partida</button><button id="importBtn">Importar partida</button><input type="file" id="importFile" accept=".json" hidden></div>
+ </div>
+ <div class="stats"><div class="stat"><small>Participantes</small><strong id="homeTotal">0 / 50</strong></div><div class="stat"><small>En juego</small><strong id="homeAlive">0</strong></div><div class="stat"><small>Ciclo actual</small><strong id="homeCycle">0</strong></div><div class="stat"><small>Drivers sin encontrar</small><strong id="homeFree">6</strong></div><div class="stat"><small>Con Driver</small><strong id="homeDrivers">0</strong></div></div>
+ <div class="grid"><div class="panel"><h3>Reglas principales</h3><ul class="muted"><li>Todos comienzan sin Driver ni gimmicks.</li><li>La compatibilidad de Driver y gimmick no se mezcla arbitrariamente.</li><li>Las alianzas pueden formarse durante la partida.</li><li>Los movimientos y decisiones se resuelven simultáneamente.</li></ul></div><div class="panel"><h3>La arena</h3><p class="muted">Seis regiones conectadas: bosque, cuevas, costa, pradera, montaña y marisma. Cada región tiene distintos riesgos y oportunidades narrativas.</p></div></div>
+</section>
+<section id="people" class="view">
+ <div class="grid">
+  <div class="panel"><h2>Crear participante</h2>
+   <label>Nombre</label><input id="pName" maxlength="28" placeholder="Nombre del participante">
+   <div class="row"><div><label>Personalidad</label><select id="pType"><option value="prudente">Prudente</option><option value="audaz">Audaz</option><option value="sociable">Sociable</option><option value="solitario">Solitario</option><option value="estratega">Estratega</option><option value="curioso">Curioso</option><option value="protector">Protector</option><option value="ambicioso">Ambicioso</option><option value="desconfiado">Desconfiado</option><option value="adaptable">Adaptable</option></select></div><div><label>Segundo rasgo</label><select id="pType2"><option value="">Ninguno</option><option value="prudente">Prudente</option><option value="audaz">Audaz</option><option value="sociable">Sociable</option><option value="solitario">Solitario</option><option value="estratega">Estratega</option><option value="curioso">Curioso</option><option value="protector">Protector</option><option value="ambicioso">Ambicioso</option><option value="desconfiado">Desconfiado</option><option value="adaptable">Adaptable</option></select></div><div><label>Experiencia</label><select id="pSkill"><option value="1">Principiante</option><option value="2" selected>Promedio</option><option value="3">Experimentado</option></select></div></div>
+   <label>Descripción / notas</label><textarea id="pBio" placeholder="Motivaciones, hábitos, detalles..."></textarea>
+   <div class="actions"><button class="primary" id="addPerson">Añadir participante</button><button id="fillNPC">Completar con NPCs hasta 50</button></div>
+   <p class="muted" id="peopleCount"></p>
+  </div>
+  <div class="panel"><h2>Participantes</h2><div id="peopleList" class="grid"></div></div>
+ </div>
+</section>
+<section id="cards" class="view">
+ <div class="panel"><h2>Tarjetas de participantes</h2><p class="muted">Cada tarjeta resume el estado, personalidad, ubicación, alianzas y recuerdos registrados.</p><div id="cardList" class="grid"></div></div>
+</section>
+<section id="game" class="view">
+ <div><h3>Orden del Game Master</h3><input id="order" maxlength="200" placeholder="Ej.: dale comida a todos · mueve a Aren a la Costa"><button type="button" id="orderGo">Decretar</button><h3>Crear criatura</h3><input id="cName" maxlength="40" placeholder="Ej.: lobo, dragón, planta carnívora"><input id="cQty" type="number" min="1" max="20" value="1" aria-label="Cantidad"><select id="cZone" aria-label="Bioma"><option>Bosque</option><option>Cuevas</option><option>Costa</option><option>Pradera</option><option>Montaña</option><option>Marisma</option></select><select id="cDanger" aria-label="Peligro"><option value="0">Pacífica</option><option value="1">Agresiva</option><option value="2">Peligrosa</option><option value="3">Temible</option></select><button type="button" id="cAdd">Crear</button><p id="orderOut" class="muted">Escribe el decreto con tus palabras. La IA lo aplica a comida, salud, energía, hambre, posición, Drivers, eliminación y recursos.</p></div>
+ <button type="button" id="fab" title="Siguiente ciclo" aria-label="Resolver siguiente ciclo">▶</button>
+ <div class="grid">
+  <div class="panel"><h2>Control de partida</h2><div class="stats"><div class="stat"><small>Ciclo</small><strong id="cycle">0</strong></div><div class="stat"><small>Activos</small><strong id="alive">0</strong></div><div class="stat"><small>Con Driver</small><strong id="drivers">0</strong></div></div>
+   <div class="actions"><button class="primary" id="nextCycle">Resolver siguiente ciclo</button><button id="autoRun">Simular 5 ciclos</button><button class="danger" id="resetGame">Reiniciar partida</button></div>
+   <p class="muted">Cada ciclo toma una instantánea del estado de todos; después se resuelven las decisiones y se aplican juntas.</p>
+  </div>
+  <div class="panel"><h2>Estado de la arena</h2><div class="arena" id="arena"></div></div>
+ </div>
+ <div class="panel" style="margin-top:14px"><h2>Registro de eventos</h2><div id="log" class="log"><p class="muted">Todavía no hay eventos. Inicia un ciclo para comenzar.</p></div></div>
+</section>
+<section id="settings" class="view">
+ <div class="panel"><h2>Ajustes</h2><div class="row"><div><label>Riesgo general</label><select id="risk"><option value="low">Bajo</option><option value="normal" selected>Normal</option><option value="high">Alto</option></select></div><div><label>Eventos por ciclo</label><select id="eventRate"><option value="few">Pocos</option><option value="normal" selected>Normal</option><option value="many">Frecuentes</option></select></div></div>
+ <div class="notice" style="margin-top:15px">Versión web inicial: las eliminaciones y los peligros son abstractos y narrativos. Los Drivers se pueden encontrar, pero todavía no permiten transformarse. No hay gimmicks ni sistema de combate detallado.</div>
+ <div class="actions"><button class="primary" id="saveSettings">Guardar ajustes</button></div></div>
+</section>
+<section id="duels" class="view">
+ <h2>Desafíos</h2><select id="fA" aria-label="Retador"></select> contra <select id="fB" aria-label="Rival"></select> <button type="button" id="fGo">Desafiar</button><p id="fOut" class="muted"></p>
+ <div id="fTabs"></div><div id="fBox" style="border:1px solid var(--line);border-radius:12px;padding:12px;margin-top:8px"></div>
+</section>
+<section id="follow" class="view">
+ <h2>Seguimiento</h2><select id="who" aria-label="Participante"></select>
+ <p id="whoStats"></p><div id="whoLog" style="border:1px solid var(--line);border-radius:12px;padding:12px;max-height:420px;overflow:auto;font-family:monospace"></div>
+</section>
+<section id="chat" class="view">
+ <button type="button" id="fab2" title="Siguiente ciclo" aria-label="Resolver siguiente ciclo">▶</button>
+ <h2>Misiones del Game Master</h2><input id="mText" maxlength="160" placeholder="Misión: encuentra el nido del dragón"><input id="mReward" maxlength="60" placeholder="Recompensa (vacío = al azar)"><button type="button" id="mGo">Publicar misión</button><p id="mOut" class="muted"></p><div id="mList"></div>
+ <h2>Chat grupal</h2><p>Solo lectura para el Game Master. Toca “Citar” para hablar en privado.</p>
+ <div id="group" style="max-height:340px;overflow:auto"></div>
+ <h2 id="privName">Chat privado</h2><div id="priv" style="max-height:260px;overflow:auto"></div>
+ <input id="privMsg" placeholder="Mensaje privado" maxlength="200"><button type="button" id="privSend">Enviar</button>
+</section>
+</main>
+<dialog id="note"><p id="noteText"></p><button type="button" id="noteOk">Aceptar</button> <button type="button" id="noteNo">Cancelar</button></dialog><footer>DGP Survival Grand Prix · Prototipo web local · Progreso guardado en este navegador</footer>
+<script>
+const zones=["Bosque","Cuevas","Costa","Pradera","Montaña","Marisma"];
+const zoneDesc=["Vegetación densa y escondites","Pasajes estrechos y poca visibilidad","Orilla expuesta y recursos limitados","Terreno abierto y fácil de cruzar","Altura, frío y caminos difíciles","Agua poco profunda y suelo inestable"];
+const names=["Aren","Nika","Dario","Mika","Soren","Luma","Kai","Vera","Taro","Ena","Riven","Noa","Izan","Cora","Ren","Yuna","Milo","Sasha","Akira","Lia"];
+let state={people:[],cycle:0,log:[],risk:"normal",eventRate:"normal",started:false};
+const $=id=>document.getElementById(id);
+function rand(a){return a[Math.floor(Math.random()*a.length)]}
+function alive(){return state.people.filter(p=>p.alive)}
+function addLog(msg,type=""){state.log.unshift({msg,type,cycle:state.cycle});state.log=state.log.slice(0,300)}
+const DRIVERS=["Faiz Driver","Double Driver","OOO Driver","Fourze Driver","Build Driver","Desire Driver"];
+const holders=()=>state.people.filter(p=>p.alive&&p.driver);
+const freeDrivers=()=>DRIVERS.filter(d=>!holders().some(p=>p.driver===d));
+function render(){
+ renderChat();renderFights();renderMissions();renderFollow();
+ $("drivers").textContent=$("homeDrivers").textContent=holders().length;$("homeFree").textContent=freeDrivers().length;
+ $("homeTotal").textContent=state.people.length+" / 50";$("homeAlive").textContent=alive().length;$("homeCycle").textContent=state.cycle;
+ $("cycle").textContent="Día "+(Math.floor(state.cycle/3)+1)+", "+["mañana","tarde","noche"][state.cycle%3];$("alive").textContent=alive().length;$("peopleCount").textContent=state.people.length+" de 50 participantes.";
+ $("peopleList").innerHTML=state.people.map(p=>personHTML(p)).join("")||'<p class="muted">Aún no hay participantes.</p>';
+ $("cardList").innerHTML=state.people.map(p=>`<div class="person"><div class="person-top"><h3>${esc(p.name)}</h3><span class="tag ${p.alive?'alive':'out'}">${p.alive?'En juego':'Fuera'}</span></div><p class="muted">${esc(traits(p))} · ${esc(p.zone)} · Experiencia ${p.skill}/3</p><p>Hambre ${p.hunger} · Energía ${p.energy} · Salud ${p.health} · Bienestar ${p.mood} · Comida ${p.food}</p><p>${esc(p.bio||"Sin descripción.")}</p><p class="muted">Alianzas: ${p.allies.length? p.allies.map(id=>esc(byId(id)?.name||"")).join(", "):"Ninguna"}</p><p class="muted">Último recuerdo: ${esc(p.memory.at(-1)||"Ninguno")}</p><small class="muted">Driver: ${esc(p.driver||"ninguno")} · Oro: ${p.gold||0} · Objetos: ${esc((p.items||[]).join(", ")||"ninguno")}</small></div>`).join("")||'<p class="muted">Crea participantes primero.</p>';
+ $("arena").innerHTML=zones.map(z=>`<div class="zone"><strong>${z}</strong><span>${zoneDesc[zones.indexOf(z)]}</span><p>${state.people.filter(p=>p.alive&&p.zone===z).length} participantes<br>Comida: ${Math.floor(state.stock[zones.indexOf(z)])} · Fauna: ${state.fauna[zones.indexOf(z)]}<br>Criaturas: ${esc(state.creatures.filter(c=>c.zone===z).map(c=>c.name+" x"+c.n).join(", ")||"ninguna")}</p></div>`).join("");
+ $("log").innerHTML=state.log.map(e=>`<div class="event ${e.type}"><b>${when(e.cycle)}:</b> ${esc(e.msg)}</div>`).join("")||'<p class="muted">Todavía no hay eventos.</p>';
+ $("continueGame").disabled=!state.people.length;
+}
+function personHTML(p){return `<div class="person"><div class="person-top"><h3>${esc(p.name)}</h3><span class="tag ${p.alive?'alive':'out'}">${p.alive?'Activo':'Fuera'}</span></div><p class="muted">${esc(traits(p))} · ${esc(p.zone)}</p><div class="bar"><i style="width:${p.energy}%"></i></div><small class="muted">Hambre ${p.hunger} · Energía ${p.energy} · Salud ${p.health} · Bienestar ${p.mood} · Comida ${p.food}</small></div>`}
+function traits(p){return [p.type,p.type2].filter(Boolean).join(" + ")}
+function byId(id){return state.people.find(p=>p.id===id)}
+function esc(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+const CAP=[60,20,50,50,30,45],REGEN=[9,3,8,8,4,7];
+const npcCombos=[[0,4],[0,6],[1,5],[1,7],[2,6],[2,8],[3,4],[3,1],[7,8],[9,5]],T=["prudente","audaz","sociable","solitario","estratega","curioso","protector","ambicioso","desconfiado","adaptable"];
+const clamp=v=>Math.max(0,Math.min(100,v));
+// completa partidas antiguas y nuevas con los campos que falten
+function upgrade(st){st.missions??=[];st.fights??=[];st.creatures??=[];st.chat??=[];st.priv??={};st.stock??=[...CAP];st.fauna??=[20,8,16,18,10,14];
+ st.people.forEach(p=>{if(p.type==="social")p.type="sociable";p.type2??="";p.hunger??=20;p.health??=100;p.mood??=75;p.food??=1;p.trust??={};p.places??={};p.driver??="";p.gather??=0;p.fish??=0});return st}
+function makePerson(name,type,skill,bio,npc=false){return {id:crypto.randomUUID?crypto.randomUUID():String(Date.now()+Math.random()),name,type,skill:Number(skill),bio,alive:true,zone:rand(zones),energy:100,type2:"",hunger:20,health:100,mood:75,food:1,trust:{},places:{},gather:0,fish:0,allies:[],memory:["Entró en la arena sin Driver ni gimmicks."],npc}}
+function addPerson(){if(state.people.length>=50)return notify("Ya hay 50 participantes.");let n=$("pName").value.trim();if(!n)return notify("Escribe un nombre.");if(state.people.some(p=>p.name.toLowerCase()===n.toLowerCase()))return notify("Ese nombre ya existe.");state.people.push(makePerson(n,$("pType").value,$("pSkill").value,$("pBio").value));const np=state.people.at(-1);np.type2=$("pType2").value===np.type?"":$("pType2").value;$("pName").value="";$("pBio").value="";addLog(n+" se ha registrado en el Grand Prix.","good");render()}
+function fillNPC(){let count=0;while(state.people.length<50){let name=rand(names)+"-"+(state.people.length+1);const c=rand(npcCombos),n=makePerson(name,T[c[0]],1+Math.floor(Math.random()*3),"Participante generado por el sistema.",true);n.type2=T[c[1]];state.people.push(n);count++}addLog("La computadora generó "+count+" participantes para completar los 50.","good");render()}
+async function start(){if(!state.people.length)return notify("Primero crea participantes o genera NPCs.");if(state.people.length<50&&!await ask("Hay "+state.people.length+" participantes. ¿Completar automáticamente hasta 50?"))return; if(state.people.length<50)fillNPC();state.started=true;addLog("El Grand Prix ha comenzado. Todos aparecen sin Driver ni gimmicks.","warn");render();show("game")}
+const has=(p,t)=>p.type===t||p.type2===t;
+const trust=(p,id)=>p.trust[id]??50;
+function remember(p,t){p.memory.push("Ciclo "+state.cycle+": "+t);p.memory=p.memory.slice(-12);note(p,t)}
+function note(p,t){(p.history??=[]).push({c:state.cycle,t});p.history=p.history.slice(-60)}
+function track(D){for(const d of D){if(d.a==="eat")note(d.p,"comió.");if(d.a==="rest")note(d.p,"descansó.");note(d.p,"Estado: "+d.p.zone+" · hambre "+d.p.hunger+" · energía "+d.p.energy+" · salud "+d.p.health+" · comida "+d.p.food)}}
+function renderFollow(){
+ const el=$("who"),v=el.value;
+ el.innerHTML=state.people.map(p=>`<option value="${esc(p.id)}">${esc(p.name)}${p.alive?"":" (fuera)"}</option>`).join("");
+ if(state.people.some(p=>p.id===v))el.value=v;
+ const p=byId(el.value);
+ $("whoStats").textContent=p?traits(p)+" · "+p.zone+" · Driver: "+(p.driver||"ninguno")+" · Objetos: "+((p.items||[]).join(", ")||"ninguno")+" · Oro: "+(p.gold||0)+" · Aliados: "+(p.allies.map(i=>byId(i)?.name).filter(Boolean).join(", ")||"ninguno"):"Todavía no hay participantes.";
+ $("whoLog").innerHTML=p?(p.history||[]).slice().reverse().map(h=>`<p><b>${when(h.c)}:</b> ${esc(h.t)}</p>`).join("")||"<p>Avanza un ciclo para ver sus movimientos.</p>":"";
+}
+$("who").onchange=renderFollow;
+function decide(p,snap){
+ const near=snap.filter(o=>o.id!==p.id&&o.zone===p.zone),z=zones.indexOf(p.zone);
+ if(p.food>0&&p.hunger>=35)return{a:"eat"};
+ const f=near.find(o=>o.hunger>=50&&trust(p,o.id)>=(has(p,"protector")?50:65));
+ if(f&&p.food>(has(p,"protector")?0:1))return{a:"share",to:f.id};
+ if(p.energy<(has(p,"prudente")?40:20))return{a:"rest"};
+ const v=near.find(o=>o.food>0&&trust(p,o.id)<40);
+ if(v&&!p.food&&p.hunger>=65&&(has(p,"ambicioso")||has(p,"desconfiado"))&&Math.random()<.2)return{a:"steal",to:v.id};
+ if(p.hunger<45&&p.food>=(has(p,"estratega")?4:2)&&p.energy<75)return{a:"rest"};
+ const curious=has(p,"curioso")||has(p,"audaz");
+ if(state.stock[z]<8||Math.random()<(curious?.25:has(p,"sociable")?.12:.06)){
+  // los recuerdos de comida y la confianza pesan en el destino
+  const score=i=>(p.places[zones[i]]||0)*3+snap.filter(o=>o.id!==p.id&&o.zone===zones[i]).reduce((t,o)=>t+(trust(p,o.id)-50)/(has(p,"solitario")?40:10),0)+Math.random()*(curious?20:8);
+  const best=zones.map((n,i)=>[n,score(i)]).filter(x=>x[0]!==p.zone).sort((a,b)=>b[1]-a[1])[0][0];
+  return{a:"move",to:best};
+ }
+ return{a:z===2||z===5?"fish":"gather"};
+}
+function cycle(){
+ upgrade(state);
+ if(!alive().length)return notify("No quedan participantes activos.");
+ state.cycle++;
+ const snap=alive().map(p=>({id:p.id,zone:p.zone,hunger:p.hunger,food:p.food}));
+ const D=snap.map(x=>({p:byId(x.id),...decide(byId(x.id),snap)}));
+ // si piden más comida de la que hay, se reparte en proporción
+ const work=D.filter(d=>d.a==="gather"||d.a==="fish").map(d=>({...d,z:zones.indexOf(d.p.zone),want:Math.random()<.5+d.p.skill*.07+d.p[d.a]*.02?2+(d.p[d.a]>=5):0}));
+ const need=zones.map((_,i)=>work.filter(w=>w.z===i).reduce((t,w)=>t+w.want,0));
+ const share=need.map((n,i)=>n?Math.min(1,state.stock[i]/n):0);
+ for(const w of work){const x=w.want*share[w.z],n=Math.floor(x)+(Math.random()<x%1?1:0),p=w.p;
+  p.food+=n;p.energy=clamp(p.energy-(w.a==="fish"?15:10));p[w.a]=Math.min(10,p[w.a]+.5);p.places[p.zone]=clamp((p.places[p.zone]||0)*.9+n);
+  remember(p,(w.a==="fish"?"pescó ":"recolectó ")+n+" en "+p.zone+".")}
+ state.stock=state.stock.map((v,i)=>Math.min(CAP[i],Math.max(0,v-need[i]*share[i])+REGEN[i]));
+ for(const d of D){const p=d.p,q=byId(d.to);
+  if(d.a==="eat"){p.food--;p.hunger=clamp(p.hunger-25)}
+  if(d.a==="rest")p.energy=clamp(p.energy+35);
+  if(d.a==="move"){p.zone=d.to;p.energy=clamp(p.energy-15);remember(p,"viajó a "+d.to+".")}
+  if(d.a==="share"&&p.food>0){p.food--;q.food++;p.trust[q.id]=clamp(trust(p,q.id)+5);q.trust[p.id]=clamp(trust(q,p.id)+(has(q,"desconfiado")?8:15));p.mood=clamp(p.mood+4);remember(q,p.name+" le dio comida.");addLog(p.name+" compartió comida con "+q.name+".","good")}
+  if(d.a==="steal"&&q.food>0){q.food--;p.food++;q.trust[p.id]=clamp(trust(q,p.id)-35);q.mood=clamp(q.mood-10);q.allies=q.allies.filter(i=>i!==p.id);p.allies=p.allies.filter(i=>i!==q.id);remember(q,p.name+" le robó comida.");addLog(p.name+" le quitó comida a "+q.name+".","warn")}
+ }
+ const risk=state.risk==="low"?.02:state.risk==="high"?.1:.05;
+ for(const p of alive()){
+  const near=alive().filter(q=>q.id!==p.id&&q.zone===p.zone);
+  if(near.length&&Math.random()<(has(p,"sociable")?.6:.2)){const q=rand(near);p.trust[q.id]=clamp(trust(p,q.id)+(has(p,"desconfiado")?1:4));
+   if(!p.allies.includes(q.id)&&trust(p,q.id)>=65&&trust(q,p.id)>=65){p.allies.push(q.id);q.allies.push(p.id);addLog(p.name+" y "+q.name+" formaron una alianza.","good")}}
+  p.mood=clamp(p.mood+((near.length>0)!==has(p,"solitario")?1:-1));
+  if(Math.random()<risk*(p.allies.length?.65:1)){p.energy=clamp(p.energy-20);remember(p,"sufrió un contratiempo en "+p.zone+".")}
+  p.hunger=clamp(p.hunger+8);
+  const harm=(p.hunger>=80?4:0)+(p.energy<=10?3:0);
+  p.health=clamp(p.health-harm+(!harm&&p.hunger<50?2:0));
+  if(!p.health){p.alive=false;addLog(p.name+" quedó fuera por agotamiento prolongado.","bad")}
+ }
+ // fauna por región: se reproduce y a veces migra
+ state.fauna=state.fauna.map(n=>Math.min(40,n+(n>1&&Math.random()<.4?1:0)));
+ if(Math.random()<.25){const a=Math.floor(Math.random()*6),b=(a+1)%6,m=Math.min(3,state.fauna[a]);state.fauna[a]-=m;state.fauna[b]+=m;addLog("Animales migran de "+zones[a]+" a "+zones[b]+".")}
+ const ev=state.eventRate==="few"?.1:state.eventRate==="many"?.5:.25;
+ if(Math.random()<ev){const i=Math.floor(Math.random()*6);state.stock[i]=Math.min(CAP[i],state.stock[i]+10);addLog("Abundancia de alimentos en "+zones[i]+".","good")}
+ // quien explora puede hallar un Driver (3 % por viaje, uno por persona)
+ for(const d of D){if(d.a!=="move"||!d.p.alive||d.p.driver)continue;const libres=freeDrivers();
+  if(libres.length&&Math.random()<.03){d.p.driver=rand(libres);remember(d.p,"encontró el "+d.p.driver+".");addLog(d.p.name+" encontró el "+d.p.driver+" en "+d.p.zone+".","warn")}}
+ const names=a=>a.map(d=>d.p.name).join(", ");
+ const by=a=>D.filter(d=>d.a===a);
+ if(by("rest").length)addLog("Descansan: "+names(by("rest"))+".");
+ if(by("eat").length)addLog("Comen: "+names(by("eat"))+".");
+ for(const [a,t] of [["gather","Recolectan"],["fish","Pescan"]]){const w=work.filter(x=>x.a===a);
+  if(w.length)addLog(t+": "+w.map(x=>x.p.name+" en "+zones[x.z]).join(", ")+".")}
+ for(const z of zones){const m=by("move").filter(d=>d.to===z);if(m.length)addLog("Llegan a "+z+": "+names(m)+".")}
+ addLog("Resumen: "+by("move").length+" se desplazan, "+(by("gather").length+by("fish").length)+" buscan comida, "+by("eat").length+" comen y "+by("rest").length+" descansan. Quedan "+alive().length+" en juego.","good");
+ wild();runMissions();track(D);chatter(D);
+ save();render();
+}
+function when(c){return c?"Día "+(Math.floor((c-1)/3)+1)+", "+["mañana","tarde","noche"][(c-1)%3]:"Inicio"}
+let quoted=null;
+const plain=t=>t.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
+const mentions=(t,w)=>new RegExp("(^|[^a-z0-9])"+plain(w).replace(/[.*+?^${}()|[\]\\]/g,"\\$&")+"($|[^a-z0-9])").test(t);
+function line(p){
+ const o=[];
+ if(p.hunger>=60)o.push("Me muero de hambre. ¿Alguien tiene algo de sobra?","No aguanto mucho más sin comer.");
+ if(p.energy<30)o.push("Necesito parar un rato.");
+ if(p.health<50)o.push("No me siento nada bien...");
+ if(p.food>=4)o.push("Hoy tuve suerte, me sobra comida.");
+ if(p.driver)o.push(has(p,"prudente")||has(p,"desconfiado")?"Encontré algo raro. Prefiero no decir más.":"¡Miren esto! Tengo el "+p.driver+".");
+ if(has(p,"solitario"))o.push("Estoy bien por mi cuenta.");
+ if(has(p,"sociable"))o.push("¿Cómo van todos por allá?");
+ o.push("Sigo en "+p.zone+".",state.stock[zones.indexOf(p.zone)]<10?"En "+p.zone+" ya casi no queda nada.":"Por "+p.zone+" todavía se encuentra comida.");
+ return rand(o);
+}
+function chatter(D){
+ const pool=alive();
+ for(let i=0;i<4&&pool.length;i++){const p=pool.splice(Math.floor(Math.random()*pool.length),1)[0];state.chat.push({id:p.id,n:p.name,t:line(p),c:state.cycle})}
+ state.chat=state.chat.slice(-100);
+}
+function renderChat(){
+ $("group").innerHTML=state.chat.slice().reverse().map(m=>`<p><b>${esc(m.n)}</b> <small class="muted">${when(m.c)}</small> ${m.id?`<button type="button" data-q="${esc(String(m.id))}">Citar</button>`:""}<br>${esc(m.t)}</p>`).join("")||"<p>Avanza un ciclo para que empiecen a hablar.</p>";
+ const p=quoted===null?null:byId(quoted);
+ $("privName").textContent=p?"Privado con "+p.name:"Chat privado";
+ $("priv").innerHTML=p?(state.priv[p.id]||[]).map(m=>`<p><b>${esc(m.de)}:</b> ${esc(m.t)}</p>`).join(""):"<p>Cita a alguien desde el grupo.</p>";
+}
+$("group").onclick=e=>{const k=e.target.dataset.q;if(k===undefined)return;quoted=state.people.find(p=>String(p.id)===k)?.id??null;renderChat()};
+function answer(p,t){
+ if(!p.alive)return"(No responde: está fuera del juego.)";
+ if(/comida|hambre|comer/.test(t))return"Tengo "+p.food+" de comida y mi hambre está en "+p.hunger+".";
+ if(/como estas|salud|energia|bien/.test(t))return p.health<50||p.energy<30?"Mal. Estoy agotado.":"Voy aguantando.";
+ if(/donde/.test(t))return has(p,"desconfiado")?"¿Para qué quieres saberlo?":"Estoy en "+p.zone+".";
+ if(/confia|alian|amig/.test(t)){const a=p.allies.map(byId).filter(x=>x&&x.alive);return a.length?"Confío en "+a.map(x=>x.name).join(", ")+".":"Todavía no confío en nadie."}
+ if(/driver/.test(t))return p.driver?"Tengo el "+p.driver+".":"No he encontrado ninguno.";
+ return has(p,"curioso")?"Interesante. ¿Por qué me lo dices a mí?":has(p,"desconfiado")?"No sé si creerte.":"Entendido, Game Master.";
+}
+$("privSend").onclick=()=>{const p=quoted===null?null:byId(quoted),t=$("privMsg").value.trim();if(!p||!t)return;
+ (state.priv[p.id]??=[]).push({de:"Game Master",t},{de:p.name,t:answer(p,plain(t))});$("privMsg").value="";save();renderChat()};
+function decree(raw){
+ const t=plain(raw),zone=zones.find(z=>mentions(t,z));
+ const cm=raw.match(/^\s*(?:crea|invoca)\s+(?:(\d+|un|una)\s+)?(.+?)(?:\s+en\s+.+)?$/i);
+ if(cm){const r=spawn(cm[2],cm[1],zone,0);return r&&r+"."}
+ let left=t,named=[];
+ for(const p of [...state.people].sort((a,b)=>b.name.length-a.name.length))if(mentions(left,p.name)){named.push(p);left=left.split(plain(p.name)).join(" ")}
+ const all=/\btodos\b/.test(t);
+ let who=named.length?named:all?alive():[];
+ if(/driver/.test(t)&&/aleatori|azar|random/.test(t)){const list=named.length?named:all?alive():zone?alive().filter(p=>p.zone===zone):[rand(alive().filter(p=>!p.driver))].filter(Boolean);const got=list.filter(p=>p.alive).map(giveKit);return got.length?got.join("; ")+".":null}
+ if(named.length===2&&/desafi|pelea|duelo|contra|\bvs\b/.test(t)){const two=[...named].sort((x,y)=>t.indexOf(plain(x.name))-t.indexOf(plain(y.name)));return fight(two[0],two[1])?"Desafío listo: "+two[0].name+" contra "+two[1].name+". Míralo en la pestaña Desafíos.":null}
+ if(/escasez|abundancia/.test(t)){const v=/abundancia/.test(t);zones.forEach((z,i)=>{if(!zone||z===zone)state.stock[i]=v?CAP[i]:0});return(v?"Abundancia":"Escasez")+" en "+(zone||"todos los biomas")+"."}
+ if(!who.length&&zone&&!/muev|manda|envia/.test(t))who=alive().filter(p=>p.zone===zone);
+ if(!who.length)return null;
+ if(/\bno\b|\bsin\b|nunca/.test(t))return null;
+ let act,label;
+ if(/reviv/.test(t)){act=p=>{p.alive=true;p.health=50;p.energy=50;p.hunger=30};label="regresan al juego"}
+ else{who=who.filter(p=>p.alive);
+  const m=raw.match(/^\s*(?:dale|env[ií]a(?:le)?|entr[eé]ga(?:le)?)\s+(?:un |una |el |la )?(.+?)\s+a\s+/i);
+  if(m&&who.length&&!/comida|alimento/i.test(m[1])){const item=m[1].slice(0,60);who.forEach(p=>{if(/driver/i.test(item))p.driver=item;else (p.items??=[]).push(item)});return who.map(p=>p.name).join(", ")+": recibe "+item+"."}
+  const driver=DRIVERS.find(d=>mentions(t,d.split(" ")[0]));
+  if(driver){if(who.length!==1||!freeDrivers().includes(driver))return null;act=p=>p.driver=driver;label="recibe el "+driver}
+  else if(/elimina/.test(t)){act=p=>{p.alive=false;p.health=0};label="quedan fuera"}
+  else if(/muev|manda|envia|\bve\b/.test(t)&&zone){act=p=>p.zone=zone;label="van a "+zone}
+  else if(/quita.*comida/.test(t)){act=p=>p.food=0;label="pierden su comida"}
+  else if(/comida|alimento/.test(t)){act=p=>p.food+=3;label="reciben comida"}
+  else if(/cura|sana/.test(t)){act=p=>p.health=100;label="recuperan la salud"}
+  else if(/descans|energia/.test(t)){act=p=>p.energy=100;label="recuperan energía"}
+  else if(/hambre/.test(t)){act=p=>p.hunger=80;label="sienten mucha hambre"}
+  else return null;
+ }
+ if(!who.length)return null;
+ who.forEach(act);
+ return who.map(p=>p.name).join(", ")+": "+label+".";
+}
+const localOrder=()=>{const raw=$("order").value.trim();if(!raw)return;const r=decree(raw);
+ $("orderOut").textContent=r||"No entendí la orden y no cambió nada. Nombra a alguien, a “todos” o un bioma, y usa una de las acciones de la lista.";
+ if(r){addLog("Decreto del Game Master: "+r,"warn");$("order").value="";save();render()}};
+// la IA traduce la orden a acciones; el juego las valida antes de aplicarlas
+const ACTIONS={comida:[p=>p.food+=3,"reciben comida"],quitar_comida:[p=>p.food=0,"pierden su comida"],curar:[p=>p.health=100,"recuperan la salud"],energia:[p=>p.energy=100,"recuperan energía"],agotar:[p=>p.energy=10,"quedan agotados"],hambre:[p=>p.hunger=80,"sienten mucha hambre"],herir:[p=>p.health=clamp(p.health-30),"resultan heridos"],eliminar:[p=>{p.alive=false;p.health=0},"quedan fuera"],revivir:[p=>{p.alive=true;p.health=50;p.energy=50;p.hunger=30},"regresan al juego"]};
+function apply(c){
+ const zone=zones.find(z=>z===c.bioma);
+ if(c.accion==="criatura")return spawn(c.criatura,c.cantidad,zone,c.peligro);
+ if(c.accion==="quitar_criatura"){const i=state.creatures.findIndex(x=>x.name.toLowerCase()===String(c.criatura).toLowerCase());if(i<0)return null;return"Desaparece: "+state.creatures.splice(i,1)[0].name}
+ if(c.accion==="escasez"||c.accion==="abundancia"){zones.forEach((z,i)=>{if(!zone||z===zone)state.stock[i]=c.accion==="abundancia"?CAP[i]:0});return c.accion+" en "+(zone||"todos los biomas")}
+ let who=state.people.filter(p=>c.todos||(c.nombres||[]).includes(p.name)||(!(c.nombres||[]).length&&c.accion!=="mover"&&zone&&p.zone===zone));
+ if(c.accion!=="revivir")who=who.filter(p=>p.alive);
+ if(!who.length)return null;
+ const list=who.map(p=>p.name).join(", ");
+ if(c.accion==="mover"){if(!zone)return null;who.forEach(p=>p.zone=zone);return list+": van a "+zone}
+ if(c.accion==="driver"||c.accion==="objeto"){const item=String((c.accion==="driver"?c.driver:c.objeto)||"").trim().slice(0,60);if(!item)return null;who.forEach(p=>{if(c.accion==="driver")p.driver=item;else (p.items??=[]).push(item);remember(p,"recibió "+item+" del Game Master.")});return list+": recibe "+item}
+ const a=ACTIONS[c.accion];if(!a)return null;who.forEach(a[0]);return list+": "+a[1];
+}
+function spawn(name,qty,zone,danger){
+ name=String(name||"").trim().slice(0,40);
+ if(!name||/human|persona|hombre|mujer|niñ|gente/i.test(name)||state.creatures.length>=30)return null;
+ const c={name,n:Math.max(1,Math.min(20,Math.floor(qty)||1)),zone:zones.includes(zone)?zone:rand(zones),danger:Math.max(0,Math.min(3,Math.floor(danger)||0))};
+ state.creatures.push(c);return"Aparece en "+c.zone+": "+c.name+" (x"+c.n+")";
+}
+// las criaturas migran, se reproducen y hieren; no eliminan por sí solas
+function wild(){
+ for(const c of state.creatures){
+  if(Math.random()<.15){c.zone=rand(zones);addLog(c.name+" (x"+c.n+") se traslada a "+c.zone+".")}
+  if(c.n>1&&c.n<20&&Math.random()<.05){c.n++;addLog("Nace una cría: "+c.name+" en "+c.zone+".")}
+  const near=alive().filter(p=>p.zone===c.zone);
+  if(c.danger&&near.length&&Math.random()<.12*c.danger){const p=rand(near);p.health=Math.max(1,p.health-8*c.danger);remember(p,"fue atacado por "+c.name+".");addLog(c.name+" ataca a "+p.name+" en "+c.zone+".","bad")}
+ }
+}
+$("cAdd").onclick=()=>{const r=spawn($("cName").value,$("cQty").value,$("cZone").value,$("cDanger").value);
+ $("orderOut").textContent=r||"Escribe una criatura que no sea humana (máximo 30 grupos).";if(r){addLog(r+".","warn");$("cName").value="";save();render()}};
+const KITS=[["Faiz Driver","Faiz Phone"],["Double Driver","Cyclone y Joker Memory"],["OOO Driver","Medallas Taka, Tora y Batta"],["Fourze Driver","Rocket Switch"],["Build Driver","Fullbottles Rabbit y Tank"],["Desire Driver","Magnum Raise Buckle"],["Sengoku Driver","Orange Lockseed"],["Gamer Driver","Mighty Action X Gashat"],["Ghost Driver","Ore Ghost Eyecon"],["Hiden Zero-One Driver","Rising Hopper Progrisekey"],["Revice Driver","Rex Vistamp"]];
+function giveKit(p){const [d,g]=rand(KITS);p.driver=d;(p.items??=[]).push(g);remember(p,"recibió "+d+" con "+g+".");return p.name+": "+d+" + "+g}
+let fightSel=0;
+function fight(a,b){
+ if(!a||!b||a===b||!a.alive||!b.alive)return false;
+ const f=[a,b].map(p=>({p,hp:100,atk:10+(p.driver?8:0)+(p.driver&&(p.items||[]).length?4:0)+Number(p.skill||1)+(p.energy<30?-4:0)+(p.health<50?-3:0)}));
+ const rounds=[f.map(x=>x.p.name+(x.p.driver?" usa "+x.p.driver:" pelea sin Driver")).join(" · ")];
+ let i=Math.random()<.5?0:1;
+ while(f[0].hp>0&&f[1].hp>0){const x=f[i],y=f[1-i],crit=Math.random()<.15,d=Math.round((x.atk+rand([0,2,4,6,8]))*(crit?1.6:1));
+  y.hp=Math.max(0,y.hp-d);rounds.push(x.p.name+" "+(crit?"conecta un golpe decisivo":rand(["ataca de frente","lanza una patada","contraataca","embiste"]))+": "+d+" de daño. A "+y.p.name+" le quedan "+y.hp+".");i=1-i}
+ const w=f[0].hp>0?0:1,win=f[w].p,lose=f[1-w].p;
+ rounds.push("Gana "+win.name+". "+lose.name+" queda herido, pero sigue en juego.");
+ lose.health=Math.max(1,lose.health-25);lose.energy=clamp(lose.energy-30);win.energy=clamp(win.energy-15);
+ remember(win,"venció a "+lose.name+" en un desafío.");remember(lose,"perdió un desafío contra "+win.name+".");
+ state.fights.unshift({title:a.name+" vs "+b.name,rounds,shown:1});state.fights=state.fights.slice(0,10);fightSel=0;
+ addLog("Desafío: "+a.name+" contra "+b.name+".","warn");return true;
+}
+function renderFights(){
+ for(const id of ["fA","fB"]){const el=$(id),v=el.value;el.innerHTML=alive().map(p=>`<option value="${esc(p.id)}">${esc(p.name)}</option>`).join("");if([...el.options].some(o=>o.value===v))el.value=v;else if(id==="fB"&&el.options.length>1)el.selectedIndex=1}
+ $("fTabs").innerHTML=state.fights.map((f,i)=>`<button type="button" class="tab${i===fightSel?" active":""}" data-f="${i}">${esc(f.title)}</button>`).join("");
+ const f=state.fights[fightSel];
+ $("fBox").innerHTML=f?`<h3>${esc(f.title)}</h3>`+f.rounds.slice(0,f.shown).map(r=>`<p>${esc(r)}</p>`).join("")+(f.shown<f.rounds.length?'<button type="button" data-n="1">Siguiente turno</button> <button type="button" data-n="all">Ver todo</button>':""):"<p>Elige dos participantes y lanza el primer desafío.</p>";
+}
+$("fTabs").onclick=e=>{const i=e.target.dataset.f;if(i!==undefined){fightSel=Number(i);renderFights()}};
+$("fBox").onclick=e=>{const n=e.target.dataset.n,f=state.fights[fightSel];if(!n||!f)return;f.shown=n==="all"?f.rounds.length:f.shown+1;save();renderFights()};
+$("fGo").onclick=()=>{const ok=fight(byId($("fA").value),byId($("fB").value));$("fOut").textContent=ok?"":"Elige dos participantes activos distintos.";if(ok){save();render()}};
+const ALIVE_ITEMS=/che+m(y|ie|i)|gochi[zs]o/i;
+function randomReward(){return rand(["comida x3","10 de oro","25 de oro",rand(KITS)[0],rand(KITS)[1]])}
+function give(p,r){
+ const n=Math.min(999,Number((r.match(/\d+/)||[])[0])||0);
+ if(/comida|raci[oó]n/i.test(r))p.food+=Math.min(n||3,20);else if(/\boro\b/i.test(r))p.gold=(p.gold||0)+(n||10);else if(/driver/i.test(r))p.driver=r;else (p.items??=[]).push(r);
+ remember(p,"ganó "+r+" en una misión.");
+}
+function react(m,count){
+ const pool=alive().filter(p=>p.name!==m.winner);
+ for(let i=0;i<count&&pool.length;i++){const p=pool.splice(Math.floor(Math.random()*pool.length),1)[0],q="“"+m.text+"”";
+  let o;
+  if(m.winner)o=["Felicidades, "+m.winner+".","Me ganaron esa misión...","La próxima será mía."];
+  else if(p.hunger>=60&&/comida/i.test(m.reward))o=["Necesito esa comida. Voy por "+q+"."];
+  else if(has(p,"prudente")||has(p,"desconfiado"))o=["¿Y si "+q+" es una trampa?","Antes de ir por "+q+", quiero saber qué riesgos hay."];
+  else if(has(p,"audaz")||has(p,"ambicioso"))o=["¡Ese premio es mío! Voy por "+q+".",m.reward+" bien vale el riesgo."];
+  else if(has(p,"sociable")||has(p,"protector"))o=["¿Quién hace "+q+" conmigo?","Vayamos en grupo y nadie sale herido."];
+  else if(has(p,"solitario"))o=["Haré "+q+" por mi cuenta."];
+  else o=["Interesante... voy a investigar "+q+".","¿Alguien sabe por dónde empezar con "+q+"?"];
+  state.chat.push({id:p.id,n:p.name,t:rand(o),c:state.cycle});
+ }
+ state.chat=state.chat.slice(-100);
+}
+function runMissions(){
+ for(const m of state.missions){
+  if(m.winner||!alive().length)continue;
+  if(Math.random()>=.35){if(Math.random()<.5)react(m,1);continue}
+  const p=rand(alive());give(p,m.reward);m.winner=p.name;p.energy=clamp(p.energy-10);
+  state.chat.push({id:p.id,n:p.name,t:"¡Misión cumplida: "+m.text+"! Me llevo "+m.reward+".",c:state.cycle});
+  addLog(p.name+" completó la misión “"+m.text+"” y obtuvo "+m.reward+".","good");
+  react(m,2);
+ }
+}
+function renderMissions(){$("mList").innerHTML=state.missions.slice().reverse().map(m=>`<p><b>${esc(m.text)}</b><br><small class="muted">Premio: ${esc(m.reward)} · ${m.winner?"cumplida por "+esc(m.winner):"abierta"}</small></p>`).join("")}
+$("mGo").onclick=()=>{const text=$("mText").value.trim(),typed=$("mReward").value.trim();
+ if(!text){$("mOut").textContent="Escribe la misión.";return}
+ if(ALIVE_ITEMS.test(typed)){$("mOut").textContent="Los Chemies y Gochizos son seres vivos, así que no pueden ser recompensa.";return}
+ const reward=typed||randomReward();state.missions.push({text,reward,winner:""});state.missions=state.missions.slice(-10);
+ state.chat.push({id:"",n:"Game Master",t:"Nueva misión: "+text+" (premio: "+reward+")",c:state.cycle});react(state.missions.at(-1),4);
+ $("mText").value=$("mReward").value=$("mOut").textContent="";save();render()};
+let busy=false;
+$("orderGo").onclick=async()=>{const raw=$("order").value.trim();if(!raw||busy)return;
+ const p0=plain(raw);if((/driver/.test(p0)&&/aleatori|azar|random/.test(p0))||/desafi|pelea|duelo|\bvs\b/.test(p0)){localOrder();return}
+ busy=true;$("orderGo").disabled=true;$("orderOut").textContent="La IA está interpretando el decreto…";
+ try{
+  const ai=await window.claude?.use("sample");if(!ai){localOrder();return}
+  const r=await ai.json(`Eres el árbitro de un juego de supervivencia. Convierte el decreto del Game Master en acciones. Responde solo JSON: {"acciones":[{"accion":"${Object.keys(ACTIONS).join("|")}|mover|driver|objeto|criatura|quitar_criatura|escasez|abundancia","nombres":[],"todos":false,"bioma":"","driver":"","objeto":"","criatura":"","cantidad":1,"peligro":0}],"no_posible":"lo que el juego no puede hacer, o vacío"}. No inventes acciones ni apliques lo que el decreto niega. La acción criatura crea cualquier ser vivo que no sea humano (peligro de 0 a 3); nunca crees humanos. Criaturas presentes: ${state.creatures.map(c=>c.name+" en "+c.zone).join(", ")}. Biomas: ${zones.join(", ")}. El Game Master puede enviar cualquier Driver (acción driver, con su nombre) o cualquier otro objeto (acción objeto). Participantes (nombre|bioma|activo): ${state.people.map(p=>p.name+"|"+p.zone+"|"+(p.alive?"sí":"no")).join("; ")}. Decreto: ${JSON.stringify(raw)}`);
+  const done=(r.acciones||[]).map(apply).filter(Boolean);
+  if(done.length){addLog("Decreto del Game Master: "+done.join(". ")+".","warn");$("order").value="";save();render()}
+  $("orderOut").textContent=(done.join(". ")||"No cambió nada.")+(r.no_posible?" Sin efecto: "+r.no_posible:"");
+ }catch(e){localOrder();$("orderOut").textContent+=" (La IA falló, código: "+(e?.code||e?.message||"desconocido")+". Se usó el modo básico.)"}
+ finally{busy=false;$("orderGo").disabled=false}
+};
+$("privSend").onclick=async()=>{const p=quoted===null?null:byId(quoted),t=$("privMsg").value.trim();if(!p||!t||busy)return;
+ busy=true;const h=(state.priv[p.id]??=[]);h.push({de:"Game Master",t});$("privMsg").value="";renderChat();
+ let out=answer(p,plain(t));
+ try{const ai=p.alive&&await window.claude?.use("sample");
+  if(ai)out=(await ai(`Interpreta a ${p.name}, participante de un juego de supervivencia (rasgos: ${traits(p)}; notas: ${p.bio}). Está en ${p.zone}; hambre ${p.hunger}/100, energía ${p.energy}, salud ${p.health}, comida ${p.food}, Driver: ${p.driver||"ninguno"}. Recuerdos: ${p.memory.slice(-6).join(" ")}\nConversación privada: ${h.slice(-8).map(m=>m.de+": "+m.t).join("\n")}\nResponde en español, en primera persona, máximo 2 frases, sin inventar hechos.`,{cache:false})).text;
+ }catch(e){}
+ h.push({de:p.name,t:out});busy=false;save();renderChat()};
+function notify(m){$("noteText").textContent=m;$("note").showModal();$("noteNo").hidden=true;$("noteOk").onclick=()=>$("note").close()}
+function ask(m){return new Promise(res=>{notify(m);$("noteNo").hidden=false;$("note").onclose=()=>{$("note").onclose=null;res($("note").returnValue==="si")};$("note").returnValue="";$("noteOk").onclick=()=>$("note").close("si");$("noteNo").onclick=()=>$("note").close("no")})}
+function show(v){document.querySelectorAll(".view").forEach(x=>x.classList.toggle("active",x.id===v));document.querySelectorAll(".tab").forEach(x=>x.classList.toggle("active",x.dataset.view===v))}
+document.querySelectorAll(".tab").forEach(b=>b.onclick=()=>show(b.dataset.view));
+$("addPerson").onclick=addPerson;$("fillNPC").onclick=fillNPC;$("newGame").onclick=async()=>{if(state.people.length&&!await ask("¿Crear una partida nueva? Se reemplazará la partida actual."))return;state={people:[],cycle:0,log:[],risk:$("risk").value,eventRate:$("eventRate").value,started:false};upgrade(state);addLog("Nueva partida preparada.");render();show("people")};
+$("nextCycle").onclick=$("fab").onclick=$("fab2").onclick=cycle;$("autoRun").onclick=()=>{for(let i=0;i<5&&alive().length;i++)cycle()};
+$("resetGame").onclick=async()=>{if(await ask("¿Reiniciar el estado de todos los participantes y el ciclo?")){state.people.forEach(p=>{p.alive=true;p.energy=100;p.allies=[];p.hunger=20;p.health=100;p.mood=75;p.food=1;p.trust={};p.places={};p.driver="";p.items=[];p.history=[];p.gold=0;p.gather=0;state.chat=[];state.priv={};state.creatures=[];state.fights=[];state.missions=[];fightSel=0;p.fish=0;p.zone=rand(zones);p.memory=["La partida fue reiniciada."]});state.cycle=0;state.log=[];delete state.stock;delete state.fauna;upgrade(state);addLog("La partida fue reiniciada.");render()}};
+$("saveSettings").onclick=()=>{state.risk=$("risk").value;state.eventRate=$("eventRate").value;addLog("Ajustes actualizados.");render();notify("Ajustes guardados.")};
+function save(){localStorage.setItem("dgp-survival-save",JSON.stringify(state))}
+$("continueGame").onclick=()=>{let s=localStorage.getItem("dgp-survival-save");if(!s)return notify("No hay una partida guardada en este navegador.");try{state=upgrade(JSON.parse(s));$("risk").value=state.risk||"normal";$("eventRate").value=state.eventRate||"normal";render();show("game")}catch(e){notify("No se pudo cargar la partida.")}};
+$("exportSave").onclick=async()=>{const d=await window.claude?.use("downloads");if(!d){const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([JSON.stringify(state,null,2)],{type:"application/json"}));a.download="DGP_partida.json";a.click();return}
+ try{await d.save({filename:"DGP_partida.json",data:JSON.stringify(state,null,2)})}catch(e){notify("No se guardó el archivo.")}};
+$("importBtn").onclick=()=>$("importFile").click();$("importFile").onchange=async e=>{let f=e.target.files[0];if(!f)return;try{let s=JSON.parse(await f.text());if(!Array.isArray(s.people))throw Error();state=upgrade(s);save();render();notify("Partida importada.")}catch(err){notify("Archivo de partida no válido.")}};
+try{const g=localStorage.getItem("dgp-survival-save");if(g){state=JSON.parse(g);$("risk").value=state.risk||"normal";$("eventRate").value=state.eventRate||"normal"}}catch(e){}
+upgrade(state);setInterval(save,5000);window.addEventListener("beforeunload",save);render();
+</script>
+</body></html>
